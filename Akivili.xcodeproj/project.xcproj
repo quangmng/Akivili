@@ -11,6 +11,8 @@
     ],
   },
   "files": [
+    { "path": "README.md", "target-membership": [ "Akivili/resources" ] },
+    { "path": ".gitignore", "target-membership": [ "Akivili/resources" ] },
     { "kind": "folder", "path": "Akivili", "target-membership": [ "Akivili" ] },
     {
       "kind": "group",
